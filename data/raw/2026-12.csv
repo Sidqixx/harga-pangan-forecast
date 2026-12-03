@@ -338,6 +338,15 @@ date,province,commodity_id,commodity,price
 2026-12-02,DI Yogyakarta,com_16,Cabai Rawit Merah,66250
 2026-12-02,DI Yogyakarta,com_3,Beras Kualitas Medium I,15400
 2026-12-02,DI Yogyakarta,com_7,Daging Ayam Ras Segar,34750
+2026-12-02,DKI Jakarta,com_10,Telur Ayam Ras Segar,26350
+2026-12-02,DKI Jakarta,com_11,Bawang Merah Ukuran Sedang,41000
+2026-12-02,DKI Jakarta,com_12,Bawang Putih Ukuran Sedang,43950
+2026-12-02,DKI Jakarta,com_13,Cabai Merah Besar,64700
+2026-12-02,DKI Jakarta,com_14,Cabai Merah Keriting,67600
+2026-12-02,DKI Jakarta,com_15,Cabai Rawit Hijau,56100
+2026-12-02,DKI Jakarta,com_16,Cabai Rawit Merah,74900
+2026-12-02,DKI Jakarta,com_3,Beras Kualitas Medium I,17050
+2026-12-02,DKI Jakarta,com_7,Daging Ayam Ras Segar,37850
 2026-12-02,Gorontalo,com_10,Telur Ayam Ras Segar,32500
 2026-12-02,Gorontalo,com_11,Bawang Merah Ukuran Sedang,44250
 2026-12-02,Gorontalo,com_12,Bawang Putih Ukuran Sedang,38150
@@ -354,33 +363,42 @@ date,province,commodity_id,commodity,price
 2026-12-02,Jambi,com_16,Cabai Rawit Merah,67000
 2026-12-02,Jambi,com_3,Beras Kualitas Medium I,17750
 2026-12-02,Jambi,com_7,Daging Ayam Ras Segar,33500
+2026-12-02,Jawa Barat,com_10,Telur Ayam Ras Segar,26550
+2026-12-02,Jawa Barat,com_11,Bawang Merah Ukuran Sedang,38950
+2026-12-02,Jawa Barat,com_12,Bawang Putih Ukuran Sedang,35450
+2026-12-02,Jawa Barat,com_13,Cabai Merah Besar,60550
+2026-12-02,Jawa Barat,com_14,Cabai Merah Keriting,70300
+2026-12-02,Jawa Barat,com_15,Cabai Rawit Hijau,53500
+2026-12-02,Jawa Barat,com_16,Cabai Rawit Merah,71850
+2026-12-02,Jawa Barat,com_3,Beras Kualitas Medium I,15800
+2026-12-02,Jawa Barat,com_7,Daging Ayam Ras Segar,37550
 2026-12-02,Jawa Tengah,com_10,Telur Ayam Ras Segar,26000
-2026-12-02,Jawa Tengah,com_11,Bawang Merah Ukuran Sedang,35150
-2026-12-02,Jawa Tengah,com_12,Bawang Putih Ukuran Sedang,36850
-2026-12-02,Jawa Tengah,com_13,Cabai Merah Besar,46750
-2026-12-02,Jawa Tengah,com_14,Cabai Merah Keriting,55900
-2026-12-02,Jawa Tengah,com_15,Cabai Rawit Hijau,51600
-2026-12-02,Jawa Tengah,com_16,Cabai Rawit Merah,65750
-2026-12-02,Jawa Tengah,com_3,Beras Kualitas Medium I,16150
-2026-12-02,Jawa Tengah,com_7,Daging Ayam Ras Segar,35900
-2026-12-02,Jawa Timur,com_10,Telur Ayam Ras Segar,25950
-2026-12-02,Jawa Timur,com_11,Bawang Merah Ukuran Sedang,32750
-2026-12-02,Jawa Timur,com_12,Bawang Putih Ukuran Sedang,28850
-2026-12-02,Jawa Timur,com_13,Cabai Merah Besar,31950
-2026-12-02,Jawa Timur,com_14,Cabai Merah Keriting,52700
-2026-12-02,Jawa Timur,com_15,Cabai Rawit Hijau,40100
-2026-12-02,Jawa Timur,com_16,Cabai Rawit Merah,62100
-2026-12-02,Jawa Timur,com_3,Beras Kualitas Medium I,15500
-2026-12-02,Jawa Timur,com_7,Daging Ayam Ras Segar,35200
-2026-12-02,Kalimantan Barat,com_10,Telur Ayam Ras Segar,33550
-2026-12-02,Kalimantan Barat,com_11,Bawang Merah Ukuran Sedang,46500
-2026-12-02,Kalimantan Barat,com_12,Bawang Putih Ukuran Sedang,40000
-2026-12-02,Kalimantan Barat,com_13,Cabai Merah Besar,75000
-2026-12-02,Kalimantan Barat,com_14,Cabai Merah Keriting,107500
-2026-12-02,Kalimantan Barat,com_15,Cabai Rawit Hijau,65000
-2026-12-02,Kalimantan Barat,com_16,Cabai Rawit Merah,90000
-2026-12-02,Kalimantan Barat,com_3,Beras Kualitas Medium I,15300
-2026-12-02,Kalimantan Barat,com_7,Daging Ayam Ras Segar,45000
+2026-12-02,Jawa Tengah,com_11,Bawang Merah Ukuran Sedang,35250
+2026-12-02,Jawa Tengah,com_12,Bawang Putih Ukuran Sedang,36800
+2026-12-02,Jawa Tengah,com_13,Cabai Merah Besar,46400
+2026-12-02,Jawa Tengah,com_14,Cabai Merah Keriting,56650
+2026-12-02,Jawa Tengah,com_15,Cabai Rawit Hijau,52500
+2026-12-02,Jawa Tengah,com_16,Cabai Rawit Merah,66150
+2026-12-02,Jawa Tengah,com_3,Beras Kualitas Medium I,16100
+2026-12-02,Jawa Tengah,com_7,Daging Ayam Ras Segar,36050
+2026-12-02,Jawa Timur,com_10,Telur Ayam Ras Segar,25350
+2026-12-02,Jawa Timur,com_11,Bawang Merah Ukuran Sedang,32550
+2026-12-02,Jawa Timur,com_12,Bawang Putih Ukuran Sedang,28150
+2026-12-02,Jawa Timur,com_13,Cabai Merah Besar,33700
+2026-12-02,Jawa Timur,com_14,Cabai Merah Keriting,52050
+2026-12-02,Jawa Timur,com_15,Cabai Rawit Hijau,41000
+2026-12-02,Jawa Timur,com_16,Cabai Rawit Merah,61950
+2026-12-02,Jawa Timur,com_3,Beras Kualitas Medium I,15250
+2026-12-02,Jawa Timur,com_7,Daging Ayam Ras Segar,34550
+2026-12-02,Kalimantan Barat,com_10,Telur Ayam Ras Segar,31250
+2026-12-02,Kalimantan Barat,com_11,Bawang Merah Ukuran Sedang,43000
+2026-12-02,Kalimantan Barat,com_12,Bawang Putih Ukuran Sedang,36050
+2026-12-02,Kalimantan Barat,com_13,Cabai Merah Besar,69800
+2026-12-02,Kalimantan Barat,com_14,Cabai Merah Keriting,82500
+2026-12-02,Kalimantan Barat,com_15,Cabai Rawit Hijau,70550
+2026-12-02,Kalimantan Barat,com_16,Cabai Rawit Merah,83800
+2026-12-02,Kalimantan Barat,com_3,Beras Kualitas Medium I,17400
+2026-12-02,Kalimantan Barat,com_7,Daging Ayam Ras Segar,36450
 2026-12-02,Kalimantan Selatan,com_10,Telur Ayam Ras Segar,28850
 2026-12-02,Kalimantan Selatan,com_11,Bawang Merah Ukuran Sedang,33600
 2026-12-02,Kalimantan Selatan,com_12,Bawang Putih Ukuran Sedang,34150
@@ -417,14 +435,14 @@ date,province,commodity_id,commodity,price
 2026-12-02,Kalimantan Utara,com_16,Cabai Rawit Merah,100850
 2026-12-02,Kalimantan Utara,com_3,Beras Kualitas Medium I,17300
 2026-12-02,Kalimantan Utara,com_7,Daging Ayam Ras Segar,47150
-2026-12-02,Kepulauan Bangka Belitung,com_10,Telur Ayam Ras Segar,30600
-2026-12-02,Kepulauan Bangka Belitung,com_11,Bawang Merah Ukuran Sedang,45750
-2026-12-02,Kepulauan Bangka Belitung,com_12,Bawang Putih Ukuran Sedang,36750
-2026-12-02,Kepulauan Bangka Belitung,com_14,Cabai Merah Keriting,96250
-2026-12-02,Kepulauan Bangka Belitung,com_15,Cabai Rawit Hijau,76250
-2026-12-02,Kepulauan Bangka Belitung,com_16,Cabai Rawit Merah,96250
-2026-12-02,Kepulauan Bangka Belitung,com_3,Beras Kualitas Medium I,17100
-2026-12-02,Kepulauan Bangka Belitung,com_7,Daging Ayam Ras Segar,46750
+2026-12-02,Kepulauan Bangka Belitung,com_10,Telur Ayam Ras Segar,31950
+2026-12-02,Kepulauan Bangka Belitung,com_11,Bawang Merah Ukuran Sedang,40500
+2026-12-02,Kepulauan Bangka Belitung,com_12,Bawang Putih Ukuran Sedang,35150
+2026-12-02,Kepulauan Bangka Belitung,com_14,Cabai Merah Keriting,88500
+2026-12-02,Kepulauan Bangka Belitung,com_15,Cabai Rawit Hijau,69500
+2026-12-02,Kepulauan Bangka Belitung,com_16,Cabai Rawit Merah,89750
+2026-12-02,Kepulauan Bangka Belitung,com_3,Beras Kualitas Medium I,16700
+2026-12-02,Kepulauan Bangka Belitung,com_7,Daging Ayam Ras Segar,41750
 2026-12-02,Lampung,com_10,Telur Ayam Ras Segar,25950
 2026-12-02,Lampung,com_11,Bawang Merah Ukuran Sedang,32500
 2026-12-02,Lampung,com_12,Bawang Putih Ukuran Sedang,34650
@@ -442,6 +460,15 @@ date,province,commodity_id,commodity,price
 2026-12-02,Maluku,com_16,Cabai Rawit Merah,118750
 2026-12-02,Maluku,com_3,Beras Kualitas Medium I,17500
 2026-12-02,Maluku,com_7,Daging Ayam Ras Segar,47650
+2026-12-02,Maluku Utara,com_10,Telur Ayam Ras Segar,40900
+2026-12-02,Maluku Utara,com_11,Bawang Merah Ukuran Sedang,57500
+2026-12-02,Maluku Utara,com_12,Bawang Putih Ukuran Sedang,56250
+2026-12-02,Maluku Utara,com_13,Cabai Merah Besar,130000
+2026-12-02,Maluku Utara,com_14,Cabai Merah Keriting,165000
+2026-12-02,Maluku Utara,com_15,Cabai Rawit Hijau,130000
+2026-12-02,Maluku Utara,com_16,Cabai Rawit Merah,195000
+2026-12-02,Maluku Utara,com_3,Beras Kualitas Medium I,18000
+2026-12-02,Maluku Utara,com_7,Daging Ayam Ras Segar,45000
 2026-12-02,Nusa Tenggara Barat,com_10,Telur Ayam Ras Segar,28700
 2026-12-02,Nusa Tenggara Barat,com_11,Bawang Merah Ukuran Sedang,28400
 2026-12-02,Nusa Tenggara Barat,com_12,Bawang Putih Ukuran Sedang,33250
@@ -469,6 +496,14 @@ date,province,commodity_id,commodity,price
 2026-12-02,Papua,com_16,Cabai Rawit Merah,143250
 2026-12-02,Papua,com_3,Beras Kualitas Medium I,19750
 2026-12-02,Papua,com_7,Daging Ayam Ras Segar,50400
+2026-12-02,Papua Barat,com_10,Telur Ayam Ras Segar,34000
+2026-12-02,Papua Barat,com_11,Bawang Merah Ukuran Sedang,52500
+2026-12-02,Papua Barat,com_12,Bawang Putih Ukuran Sedang,50000
+2026-12-02,Papua Barat,com_13,Cabai Merah Besar,75000
+2026-12-02,Papua Barat,com_14,Cabai Merah Keriting,77500
+2026-12-02,Papua Barat,com_16,Cabai Rawit Merah,105000
+2026-12-02,Papua Barat,com_3,Beras Kualitas Medium I,17850
+2026-12-02,Papua Barat,com_7,Daging Ayam Ras Segar,51200
 2026-12-02,Riau,com_10,Telur Ayam Ras Segar,27300
 2026-12-02,Riau,com_11,Bawang Merah Ukuran Sedang,35500
 2026-12-02,Riau,com_12,Bawang Putih Ukuran Sedang,32800
@@ -478,15 +513,15 @@ date,province,commodity_id,commodity,price
 2026-12-02,Riau,com_16,Cabai Rawit Merah,65400
 2026-12-02,Riau,com_3,Beras Kualitas Medium I,17750
 2026-12-02,Riau,com_7,Daging Ayam Ras Segar,26950
-2026-12-02,Semua Provinsi,com_10,Telur Ayam Ras Segar,29000
-2026-12-02,Semua Provinsi,com_11,Bawang Merah Ukuran Sedang,38450
-2026-12-02,Semua Provinsi,com_12,Bawang Putih Ukuran Sedang,37400
-2026-12-02,Semua Provinsi,com_13,Cabai Merah Besar,59700
-2026-12-02,Semua Provinsi,com_14,Cabai Merah Keriting,76900
-2026-12-02,Semua Provinsi,com_15,Cabai Rawit Hijau,68750
-2026-12-02,Semua Provinsi,com_16,Cabai Rawit Merah,89600
-2026-12-02,Semua Provinsi,com_3,Beras Kualitas Medium I,16650
-2026-12-02,Semua Provinsi,com_7,Daging Ayam Ras Segar,38150
+2026-12-02,Semua Provinsi,com_10,Telur Ayam Ras Segar,29350
+2026-12-02,Semua Provinsi,com_11,Bawang Merah Ukuran Sedang,39300
+2026-12-02,Semua Provinsi,com_12,Bawang Putih Ukuran Sedang,38300
+2026-12-02,Semua Provinsi,com_13,Cabai Merah Besar,62950
+2026-12-02,Semua Provinsi,com_14,Cabai Merah Keriting,78100
+2026-12-02,Semua Provinsi,com_15,Cabai Rawit Hijau,69800
+2026-12-02,Semua Provinsi,com_16,Cabai Rawit Merah,92050
+2026-12-02,Semua Provinsi,com_3,Beras Kualitas Medium I,16750
+2026-12-02,Semua Provinsi,com_7,Daging Ayam Ras Segar,38300
 2026-12-02,Sulawesi Barat,com_10,Telur Ayam Ras Segar,24600
 2026-12-02,Sulawesi Barat,com_11,Bawang Merah Ukuran Sedang,37500
 2026-12-02,Sulawesi Barat,com_12,Bawang Putih Ukuran Sedang,38100
@@ -555,3 +590,38 @@ date,province,commodity_id,commodity,price
 2026-12-02,Sumatera Utara,com_16,Cabai Rawit Merah,48900
 2026-12-02,Sumatera Utara,com_3,Beras Kualitas Medium I,15600
 2026-12-02,Sumatera Utara,com_7,Daging Ayam Ras Segar,39950
+2026-12-03,Jawa Tengah,com_10,Telur Ayam Ras Segar,25400
+2026-12-03,Jawa Tengah,com_11,Bawang Merah Ukuran Sedang,34250
+2026-12-03,Jawa Tengah,com_12,Bawang Putih Ukuran Sedang,34850
+2026-12-03,Jawa Tengah,com_13,Cabai Merah Besar,43350
+2026-12-03,Jawa Tengah,com_14,Cabai Merah Keriting,54150
+2026-12-03,Jawa Tengah,com_15,Cabai Rawit Hijau,44750
+2026-12-03,Jawa Tengah,com_16,Cabai Rawit Merah,63400
+2026-12-03,Jawa Tengah,com_3,Beras Kualitas Medium I,15350
+2026-12-03,Jawa Tengah,com_7,Daging Ayam Ras Segar,35750
+2026-12-03,Jawa Timur,com_10,Telur Ayam Ras Segar,27000
+2026-12-03,Jawa Timur,com_11,Bawang Merah Ukuran Sedang,32000
+2026-12-03,Jawa Timur,com_12,Bawang Putih Ukuran Sedang,25500
+2026-12-03,Jawa Timur,com_13,Cabai Merah Besar,30000
+2026-12-03,Jawa Timur,com_15,Cabai Rawit Hijau,45000
+2026-12-03,Jawa Timur,com_16,Cabai Rawit Merah,65000
+2026-12-03,Jawa Timur,com_3,Beras Kualitas Medium I,15800
+2026-12-03,Jawa Timur,com_7,Daging Ayam Ras Segar,36500
+2026-12-03,Papua,com_10,Telur Ayam Ras Segar,37500
+2026-12-03,Papua,com_11,Bawang Merah Ukuran Sedang,61250
+2026-12-03,Papua,com_12,Bawang Putih Ukuran Sedang,54500
+2026-12-03,Papua,com_13,Cabai Merah Besar,103000
+2026-12-03,Papua,com_14,Cabai Merah Keriting,109150
+2026-12-03,Papua,com_15,Cabai Rawit Hijau,82900
+2026-12-03,Papua,com_16,Cabai Rawit Merah,143750
+2026-12-03,Papua,com_3,Beras Kualitas Medium I,19750
+2026-12-03,Papua,com_7,Daging Ayam Ras Segar,50400
+2026-12-03,Semua Provinsi,com_10,Telur Ayam Ras Segar,29950
+2026-12-03,Semua Provinsi,com_11,Bawang Merah Ukuran Sedang,42500
+2026-12-03,Semua Provinsi,com_12,Bawang Putih Ukuran Sedang,38300
+2026-12-03,Semua Provinsi,com_13,Cabai Merah Besar,58800
+2026-12-03,Semua Provinsi,com_14,Cabai Merah Keriting,81650
+2026-12-03,Semua Provinsi,com_15,Cabai Rawit Hijau,57550
+2026-12-03,Semua Provinsi,com_16,Cabai Rawit Merah,90700
+2026-12-03,Semua Provinsi,com_3,Beras Kualitas Medium I,16950
+2026-12-03,Semua Provinsi,com_7,Daging Ayam Ras Segar,40900
