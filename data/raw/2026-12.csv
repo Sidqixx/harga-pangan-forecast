@@ -4088,6 +4088,14 @@ date,province,commodity_id,commodity,price
 2026-12-18,Kepulauan Bangka Belitung,com_16,Cabai Rawit Merah,108150
 2026-12-18,Kepulauan Bangka Belitung,com_3,Beras Kualitas Medium I,16700
 2026-12-18,Kepulauan Bangka Belitung,com_7,Daging Ayam Ras Segar,43900
+2026-12-18,Kepulauan Riau,com_10,Telur Ayam Ras Segar,30250
+2026-12-18,Kepulauan Riau,com_11,Bawang Merah Ukuran Sedang,47950
+2026-12-18,Kepulauan Riau,com_12,Bawang Putih Ukuran Sedang,30400
+2026-12-18,Kepulauan Riau,com_14,Cabai Merah Keriting,106350
+2026-12-18,Kepulauan Riau,com_15,Cabai Rawit Hijau,73700
+2026-12-18,Kepulauan Riau,com_16,Cabai Rawit Merah,80850
+2026-12-18,Kepulauan Riau,com_3,Beras Kualitas Medium I,15550
+2026-12-18,Kepulauan Riau,com_7,Daging Ayam Ras Segar,43950
 2026-12-18,Lampung,com_10,Telur Ayam Ras Segar,28200
 2026-12-18,Lampung,com_11,Bawang Merah Ukuran Sedang,33900
 2026-12-18,Lampung,com_12,Bawang Putih Ukuran Sedang,34650
@@ -4158,14 +4166,14 @@ date,province,commodity_id,commodity,price
 2026-12-18,Riau,com_3,Beras Kualitas Medium I,17800
 2026-12-18,Riau,com_7,Daging Ayam Ras Segar,31200
 2026-12-18,Semua Provinsi,com_10,Telur Ayam Ras Segar,30550
-2026-12-18,Semua Provinsi,com_11,Bawang Merah Ukuran Sedang,41600
-2026-12-18,Semua Provinsi,com_12,Bawang Putih Ukuran Sedang,38650
+2026-12-18,Semua Provinsi,com_11,Bawang Merah Ukuran Sedang,41750
+2026-12-18,Semua Provinsi,com_12,Bawang Putih Ukuran Sedang,38400
 2026-12-18,Semua Provinsi,com_13,Cabai Merah Besar,76750
-2026-12-18,Semua Provinsi,com_14,Cabai Merah Keriting,92800
-2026-12-18,Semua Provinsi,com_15,Cabai Rawit Hijau,76550
-2026-12-18,Semua Provinsi,com_16,Cabai Rawit Merah,108500
-2026-12-18,Semua Provinsi,com_3,Beras Kualitas Medium I,16800
-2026-12-18,Semua Provinsi,com_7,Daging Ayam Ras Segar,40550
+2026-12-18,Semua Provinsi,com_14,Cabai Merah Keriting,93200
+2026-12-18,Semua Provinsi,com_15,Cabai Rawit Hijau,76450
+2026-12-18,Semua Provinsi,com_16,Cabai Rawit Merah,107600
+2026-12-18,Semua Provinsi,com_3,Beras Kualitas Medium I,16750
+2026-12-18,Semua Provinsi,com_7,Daging Ayam Ras Segar,40650
 2026-12-18,Sulawesi Barat,com_10,Telur Ayam Ras Segar,25400
 2026-12-18,Sulawesi Barat,com_11,Bawang Merah Ukuran Sedang,39150
 2026-12-18,Sulawesi Barat,com_12,Bawang Putih Ukuran Sedang,38100
